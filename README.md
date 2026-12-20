@@ -20,6 +20,7 @@ This project explores brain regions that are activated in individuals suffering 
 - **structural.nii.gz:** The anatomical data that was used in the analysis
 - **MRI_PTSD.png:** The fMRI visualization saved as an image
 - **histogram.png:** The histogram of the distribution of voxels saved as an image
+- **Pull_request.png:** A screenshot of the feedback I gave to another student, through a pull request
 
 # Python packages
 
